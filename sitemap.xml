@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://stormheadsup.github.io/</loc></url>
+  <url><loc>https://stormheadsup.github.io/faq.html</loc></url>
+  <url><loc>https://stormheadsup.github.io/learn/</loc></url>
+  <url><loc>https://stormheadsup.github.io/learn/spc-risk-levels.html</loc></url>
+  <url><loc>https://stormheadsup.github.io/learn/watch-vs-warning.html</loc></url>
+  <url><loc>https://stormheadsup.github.io/learn/understanding-dew-point.html</loc></url>
+  <url><loc>https://stormheadsup.github.io/learn/barometric-pressure.html</loc></url>
+  <url><loc>https://stormheadsup.github.io/learn/understanding-weather-radar.html</loc></url>
+  <url><loc>https://stormheadsup.github.io/learn/winter-weather-alerts.html</loc></url>
 </urlset>
